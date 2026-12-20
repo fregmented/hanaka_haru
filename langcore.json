@@ -8,7 +8,7 @@
     "ja": "花香ハル",
     "ko": "하나카 하루"
   },
-  "description": "Zero-SDK WebGL2 Live2D character package for Hanaka Haru (43 native RGBA parts, schema 2).",
+  "description": "Zero-SDK WebGL2 Live2D character package for Hanaka Haru (45 native RGBA parts, schema 2, removable cropped hoodie jacket).",
   "author": "fregmented",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [

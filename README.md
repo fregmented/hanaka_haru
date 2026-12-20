@@ -10,7 +10,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/WebGL2-Zero--SDK-2B2D31?style=flat-square" alt="WebGL2 Zero-SDK" />
-  <img src="https://img.shields.io/badge/Parts-43%20RGBA%20PNG-C97B48?style=flat-square" alt="43 RGBA PNG Parts" />
+  <img src="https://img.shields.io/badge/Parts-45%20RGBA%20PNG-C97B48?style=flat-square" alt="45 RGBA PNG Parts" />
   <img src="https://img.shields.io/badge/Rig-Schema%202-2B2D31?style=flat-square" alt="Rig Schema 2" />
   <img src="https://img.shields.io/badge/Locales-ko%20%C2%B7%20en%20%C2%B7%20ja%20%C2%B7%20zh-C97B48?style=flat-square" alt="5 Locales" />
   <a href="./characters/hanaka-haru/LICENSE.md"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-555555?style=flat-square" alt="CC BY-NC-ND 4.0" /></a>
@@ -18,7 +18,7 @@
 
 <p>
   <strong>LangCore Live2D Studio</strong>용 Zero-SDK WebGL2 캐릭터 패키지입니다.<br />
-  정면 원화 한 장을 43개 네이티브 RGBA 레이어로 분해해 별도 Cubism SDK 없이 브라우저에서 바로 움직이게 만들었습니다.
+  정면 원화 한 장을 45개 네이티브 RGBA 레이어로 분해해 별도 Cubism SDK 없이 브라우저에서 바로 움직이게 만들었습니다.
 </p>
 
 <p>
@@ -50,7 +50,7 @@
         <strong>하나카 하루</strong>는 시안·마젠타 라인이 들어간 크롭 후드 테크웨어를 입은 오리지널 캐릭터입니다. 짙은 갈색에서 크림색으로 이어지는 옴브레 단발과 둥근 수인 귀가 특징입니다.
       </p>
       <p>
-        <code>nb3-live2d-studio</code> 파이프라인으로 43개 파츠를 분리했습니다. 헤드룸 여백을 둔 <code>996×1328</code> 논리 캔버스 위에 <code>schema: 2</code> 규격으로 리깅했습니다. 고개를 돌리거나 표정을 바꾸면 물리 엔진에 맞춰 수인 귀가 탄성 있게 움직이고 허리 버클 스트랩은 진자 운동을 하며 플리츠 스커트도 함께 흔들립니다.
+        <code>nb3-live2d-studio</code> 파이프라인으로 45개 파츠를 분리했습니다. 헤드룸 여백을 둔 <code>996×1328</code> 논리 캔버스 위에 <code>schema: 2</code> 규격으로 리깅했습니다. 크롭 후드 상의(<code>jacket_torso</code>, <code>collar_back</code>, <code>sleeve_R</code>, <code>sleeve_L</code>)를 벗기면 안쪽 민소매 티(<code>body_inner</code>)와 맨팔(<code>arm_R</code>, <code>arm_L</code>)만 깔끔하게 남습니다. 고개를 돌리거나 표정을 바꾸면 물리 엔진에 맞춰 수인 귀가 탄성 있게 움직이고 허리 버클 스트랩은 진자 운동을 하며 플리츠 스커트도 함께 흔들립니다.
       </p>
       <table>
         <tr>
@@ -71,7 +71,7 @@
         </tr>
         <tr>
           <td>파츠 수</td>
-          <td>크롭한 네이티브 RGBA PNG 43개 (<code>rig.json</code> <code>schema: 2</code>)</td>
+          <td>크롭한 네이티브 RGBA PNG 45개 (<code>rig.json</code> <code>schema: 2</code>)</td>
         </tr>
         <tr>
           <td>물리 포인트</td>
@@ -122,7 +122,7 @@
       <img src="./characters/hanaka-haru/parts/jacket_torso.png" height="96" alt="크롭 후드 재킷 파츠" />
       <br />
       <strong>크롭 후드 재킷</strong><br />
-      <sub><code>jacket_torso</code><br />시안·마젠타 테크웨어 디테일</sub>
+      <sub><code>jacket_torso</code> · <code>collar_back</code> · <code>sleeve_R/L</code><br />탈착 가능한 크롭 후드 상의 (벗으면 민소매 티 유지)</sub>
     </td>
     <td align="center" width="33%">
       <img src="./characters/hanaka-haru/parts/skirt_pleated.png" height="96" alt="플리츠 스커트 파츠" />
@@ -142,12 +142,12 @@
 </table>
 
 <details>
-<summary>43개 전체 파츠 분류 보기</summary>
+<summary>45개 전체 파츠 분류 보기</summary>
 
 | 그룹 | 개수 | 포함 파츠 | 스텐실·표정 참고 |
 |---|---:|---|---|
 | 헤어 (`hair`) | 4 | `back_hair`, `hair_side_R`, `hair_side_L`, `hair_bangs` | `pack.json` 앞머리 그림자(`offsetY: 6`) 적용 |
-| 바디 (`body`) | 7 | `collar_back`, `arm_R`, `arm_L`, `body_inner`, `neck_shadow`, `skirt_pleated`, `jacket_torso` | `neck_shadow`는 `body_inner`로 클리핑 |
+| 바디 (`body`) | 9 | `collar_back`, `arm_R`, `arm_L`, `body_inner`, `neck_shadow`, `skirt_pleated`, `sleeve_R`, `sleeve_L`, `jacket_torso` | `neck_shadow`는 `body_inner`로 클리핑, 상의 4파츠 분리 탈착 가능 |
 | 액세서리 (`accessory`) | 4 | `strap_R`, `strap_L`, `head_fin_R`, `head_fin_L` | 허리 스트랩과 수인 귀에 물리 연동 |
 | 헤드 (`head`) | 1 | `face_base` | 얼굴 베이스 및 볼 홍조 |
 | 얼굴·표정 (`face`) | 27 | 코 1, 양쪽 눈(흰자·홍채·하이라이트 2종·별빛 눈·위아래 속눈썹·쌍꺼풀·감은 눈) 18, 입(입안·혀·치아·열린 입술·삐죽 입·닫힌 입) 6, 눈썹 2 | 홍채·하이라이트·별빛 눈은 각 `eye_*_sclera`에, 혀·치아는 `mouth_cavity`에 스텐실 클리핑 |
@@ -180,15 +180,15 @@ hanaka_haru/
 └── characters/
     └── hanaka-haru/
         ├── pack.json                # 캐릭터 메타데이터 및 5개 언어 문구
-        ├── rig.json                 # Schema 2 리깅 데이터 (43파츠, 피벗, 스텐실 클립)
+        ├── rig.json                 # Schema 2 리깅 데이터 (45파츠, 피벗, 스텐실 클립)
         ├── avatar.png               # 정사각 초상화 배지 (306×306)
         ├── LICENSE.md               # 아트워크 라이선스 전문 (CC BY-NC-ND 4.0)
-        └── parts/                   # 43개 크롭 네이티브 RGBA PNG 파츠
+        └── parts/                   # 45개 크롭 네이티브 RGBA PNG 파츠
 ```
 
 - [`langcore.json`](./langcore.json): 캐릭터 목록과 패키지 기본 정보를 담는 루트 매니페스트입니다.
 - [`characters/hanaka-haru/pack.json`](./characters/hanaka-haru/pack.json): 강조 색상(`#C97B48`), 앞머리 그림자 설정, 5개 언어(`ko`, `en`, `ja`, `zh-CN`, `zh-TW`) 표시 문구가 들어 있습니다.
-- [`characters/hanaka-haru/rig.json`](./characters/hanaka-haru/rig.json): 43개 파츠의 Z-인덱스, 피벗 좌표, 메시 분할 수, 스텐실 클리핑 관계를 기록한 파일입니다.
+- [`characters/hanaka-haru/rig.json`](./characters/hanaka-haru/rig.json): 45개 파츠의 Z-인덱스, 피벗 좌표, 메시 분할 수, 스텐실 클리핑 관계를 기록한 파일입니다.
 
 ## 라이선스
 
@@ -197,4 +197,4 @@ hanaka_haru/
 - **허용 범위**: 개인 학습, 비상업 연구, 로컬 스튜디오 미리보기 및 테스트, 원작자 출처를 밝힌 비상업 전시
 - **제한 범위**: 상업적 이용, 유료 SaaS·호스팅, 굿즈 판매, 저작자의 서면 허가 없는 수정본 및 분해 파츠 재배포
 
-원화(`hanaka_haru_default.png`)에서 `nb3-live2d-studio` 워크플로와 `rigkit`(`schema: 2`)을 거쳐 43개 레이어를 모두 제작했습니다. 서드파티 Cubism `.moc3` 바이너리나 `.model3.json`, 재배포가 제한된 PSD 원본 파일은 들어 있지 않습니다. 자세한 내용은 [characters/hanaka-haru/LICENSE.md](./characters/hanaka-haru/LICENSE.md)에서 확인할 수 있습니다.
+원화(`hanaka_haru_default.png`)에서 `nb3-live2d-studio` 워크플로와 `rigkit`(`schema: 2`)을 거쳐 45개 레이어를 모두 제작했습니다. 서드파티 Cubism `.moc3` 바이너리나 `.model3.json`, 재배포가 제한된 PSD 원본 파일은 들어 있지 않습니다. 자세한 내용은 [characters/hanaka-haru/LICENSE.md](./characters/hanaka-haru/LICENSE.md)에서 확인할 수 있습니다.

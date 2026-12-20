@@ -16,5 +16,5 @@ All visual artwork, layered PNG parts, portraits, and character-specific rig dat
 
 ## Provenance
 
-- All 43 native-RGBA layered PNG parts were decomposed from the author's original front illustration (`hanaka_haru_default.png`) via the Nano Banana 3 Live2D Studio workflow and packed with `rigkit` (`schema: 2`).
+- All 45 native-RGBA layered PNG parts were decomposed from the author's original front illustration (`hanaka_haru_default.png`) via the Nano Banana 3 Live2D Studio workflow and packed with `rigkit` (`schema: 2`).
 - No third-party Cubism `.moc3` binaries, `.model3.json` packages, or restricted PSD source files are included.
